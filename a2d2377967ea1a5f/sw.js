@@ -1,6 +1,6 @@
 'use strict';
 // Limit offline storage to this installation path and this app's own assets.
-const base=self.registration.scope, prefix='ritm-v1:'+encodeURIComponent(new URL(base).pathname)+':', cacheName=prefix+'ff9bac11c1bb6062';
+const base=self.registration.scope, prefix='ritm-v1:'+encodeURIComponent(new URL(base).pathname)+':', cacheName=prefix+'9d72b91ad6224150';
 const assets=["index.html", "manifest.webmanifest", "icons/ritm.svg", "icons/apple-180.png", "icons/ritm-192.png", "icons/ritm-512.png", "icons/ritm-maskable-512.png"], index=new URL('index.html',base).href;
 const allowed=new Set(assets.map(p=>new URL(p,base).href));
 self.addEventListener('install',e=>e.waitUntil((async()=>{
