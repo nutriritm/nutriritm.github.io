@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Ритм — личный справочник",
+  "short_name": "Ритм",
+  "description": "Расписание и справочник добавок на три месяца.",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#214940",
+  "background_color": "#f6f5ef",
+  "icons": [
+    {
+      "src": "./icons/ritm-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/ritm-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/ritm-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
